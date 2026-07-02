@@ -1,0 +1,11 @@
+D:\Projects\ConfigSettings\ConfigManager\bin\Debug\net10.0\ConfigManager.deps.json
+D:\Projects\ConfigSettings\ConfigManager\bin\Debug\net10.0\ConfigManager.dll
+D:\Projects\ConfigSettings\ConfigManager\bin\Debug\net10.0\ConfigManager.pdb
+D:\Projects\ConfigSettings\ConfigManager\obj\Debug\net10.0\ConfigManager.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\ConfigSettings\ConfigManager\obj\Debug\net10.0\ConfigManager.AssemblyInfoInputs.cache
+D:\Projects\ConfigSettings\ConfigManager\obj\Debug\net10.0\ConfigManager.AssemblyInfo.cs
+D:\Projects\ConfigSettings\ConfigManager\obj\Debug\net10.0\ConfigManager.csproj.CoreCompileInputs.cache
+D:\Projects\ConfigSettings\ConfigManager\obj\Debug\net10.0\ConfigManager.dll
+D:\Projects\ConfigSettings\ConfigManager\obj\Debug\net10.0\refint\ConfigManager.dll
+D:\Projects\ConfigSettings\ConfigManager\obj\Debug\net10.0\ConfigManager.pdb
+D:\Projects\ConfigSettings\ConfigManager\obj\Debug\net10.0\ref\ConfigManager.dll
